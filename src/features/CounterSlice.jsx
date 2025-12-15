@@ -1,23 +1,24 @@
 import { createSlice } from "@reduxjs/toolkit";
 
-const counterSlice = createSlice(
-    {
-        name: "counter",
+const counterSlice = createSlice({
+  name: "counter",
 
-        initialState: {
-            count: 0,
-        },
+  initialState: {
+    count: 0,
+  },
 
-        reducers: {
-            increment : (state)=> {
-                state.count += 1
-            },
-            decrement : (state) => {
-                state.count -= 1
-            },
-            incrementByFive : (state) => {
-                state.count += 5
-            }
-        }
-    }
-)
+  reducers: {
+    increment: (state) => {
+      state.count += 1;
+    },
+    decrement: (state) => {
+      state.count -= 1;
+    },
+    incrementByFive: (state) => {
+      state.count += 5;
+    },
+  },
+});
+
+export const { increment, decrement, incrementByFive } = counterSlice.actions;
+export default counterSlice.reducer;
